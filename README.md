@@ -60,5 +60,22 @@ Some insights identified from the analysis include:
 - Patients taking multiple medications have increased readmission probability.
 
 ---
+## Future Improvements
 
-## Project Structure
+- Implement predictive machine learning models for readmission prediction
+- Add patient-level risk scoring
+- Integrate real-time healthcare data sources
+
+---
+
+## Author
+
+**Khushi Bhatia**  
+BCA Student  
+Data Analyst
+
+---
+
+## License
+
+This project is for educational and portfolio purposes.
